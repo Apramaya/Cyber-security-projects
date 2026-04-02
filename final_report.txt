@@ -1,0 +1,22 @@
+
+PASSWORD SECURITY AUDIT REPORT
+------------------------------
+Project Name: Password Cracking & Credential Attack Suite
+
+Summary:
+Weak password practices were identified during testing using
+dictionary-based and brute-force simulation techniques.
+
+Attack Techniques Simulated:
+- Dictionary Attack
+- Brute-Force Attack (Simulation)
+
+Risk Level:
+HIGH
+
+Recommendations:
+1. Use passwords with a minimum of 12 characters
+2. Avoid using names, birth years, or common words
+3. Use a combination of uppercase, lowercase, numbers, and symbols
+4. Enable account lockout after multiple failed attempts
+5. Implement multi-factor authentication (MFA)
